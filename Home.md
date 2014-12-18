@@ -9,7 +9,7 @@ The workshop will follow a lecture and discussion format.  There are no computer
 
 This is not an introductory workshop.  To benefit from the workshop, participants should have prior experience programming in Python, Numpy, and Pandas.  The following link contains materials from a different CSCAR workshop focusing on data management and basic data analysis in Python:
 
-(https://github.com/kshedden/python-workshop/wiki/Home)
+https://github.com/kshedden/python-workshop/wiki/Home
 
 More details about the specific topics to be covered in the workshop will be posted to this site as the workshop approaches.
 
