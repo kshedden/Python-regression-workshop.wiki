@@ -11,6 +11,8 @@ This is not an introductory workshop.  To benefit from the workshop, participant
 
 https://github.com/kshedden/python-workshop/wiki/Home
 
+Participants should also be familiar with regression analysis, at least at the level of multiple linear regression.
+
 More details about the specific topics to be covered in the workshop will be posted to this site as the workshop approaches.
 
 CSCAR provides consulting in the use of Python, R and other software tools for data analysis.  U-M researchers using these tools may schedule appointments with CSCAR consultants to receive assistance.
