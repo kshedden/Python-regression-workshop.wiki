@@ -6,3 +6,6 @@ During the workshop, we will talk through some of the following scripts:
 
 [Logistic regression analysis of low birth weight data]
 (http://nbviewer.ipython.org/urls/umich.box.com/shared/static/20nyq9kap75rhet9eujh.ipynb)
+
+[Poisson and negative binomial analysis of fish abundance data]
+(http://nbviewer.ipython.org/urls/umich.box.com/shared/static/0lgt5635uo6rhakjj9d5.ipynb)
